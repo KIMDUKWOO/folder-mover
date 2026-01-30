@@ -1,6 +1,5 @@
-import { defineConfig }from"vite";
+import { defineConfig } from "vite";
 
-exportdefaultdefineConfig({
-base:"/folder-mover/",
+export default defineConfig({
+  base: "/folder-mover/",
 });
-
